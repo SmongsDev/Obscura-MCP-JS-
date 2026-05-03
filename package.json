@@ -1,0 +1,24 @@
+{
+  "name": "obscura-mcp",
+  "version": "0.1.0",
+  "description": "MCP server bridging Obscura headless browser and Playwright",
+  "type": "module",
+  "main": "index.mjs",
+  "bin": {
+    "obscura-mcp": "./index.mjs"
+  },
+  "scripts": {
+    "start": "node index.mjs",
+    "start:external": "OBSCURA_EXTERNAL=true node index.mjs",
+    "start:no-stealth": "OBSCURA_STEALTH=false node index.mjs"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0",
+    "playwright-core": "^1.44.0"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": ["mcp", "browser", "playwright", "obscura", "scraping", "ai-agent"],
+  "license": "MIT"
+}
